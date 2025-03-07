@@ -1,0 +1,54 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+h2, h3 {
+    color: #0056b3;
+    text-align: center;
+}
+
+#map {
+    height: 400px;
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.incident-item, .ambulance-item {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #e0f7fa;
+    transition: background-color 0.3s ease;
+}
+
+.ambulance-item {
+    background-color: #f9f9f9;
+}
+
+.incident-item:hover, .ambulance-item:hover {
+    background-color: #d0ebff;
+}
+
+.btn-logout {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    background-color: red;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    width: 120px;
+    margin: 0 auto;
+    display: block;
+}
+
+.btn-logout:hover {
+    background-color: #c9302c;
+}
